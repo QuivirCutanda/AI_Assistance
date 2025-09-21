@@ -1,0 +1,54 @@
+🎤 Voice Commands
+🔹 General
+“exit” / “quit” / “stop” → Assistant says Goodbye! and closes.
+
+🔹 Open Websites
+Say “open [website]” or “go to [website]”:
+facebook
+youtube
+google
+gmail
+twitter
+instagram
+linkedin
+netflix
+amazon
+spotify
+github
+reddit
+discor
+whatsapp
+tiktok
+
+✅ Special search:
+“search [query] on youtube” → Opens YouTube search results.
+“search [query] on google” → Opens Google search results.
+
+🔹 Open Windows Apps
+
+Say “open [app name]”:
+
+file explorer / explorer
+settings
+notepad
+calculator
+paint
+wordpad
+command prompt
+terminal
+task manager
+control panel
+
+🔹 Music
+
+“play music [title]” → Opens YouTube search for the given title.
+
+🔹 System Commands
+“shutdown”
+“power off”
+“turn off” → Shuts down the computer.
+
+“format computer”
+“format my computer”
+“format pc”
+“format hard drive”
